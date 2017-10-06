@@ -1,0 +1,4 @@
+## `#define <symbol> := <term> .` ##
+
+TODO
+

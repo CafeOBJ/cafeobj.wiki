@@ -1,0 +1,4 @@
+## `option { reset | = <name> }` ##
+
+(pignose)
+

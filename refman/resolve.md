@@ -1,0 +1,4 @@
+## `resolve {. | <file-path> }` ##
+
+(pignose)
+

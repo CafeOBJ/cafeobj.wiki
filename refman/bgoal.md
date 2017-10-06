@@ -1,0 +1,4 @@
+## `bgoal <term> .` ##
+
+(pignose)
+
