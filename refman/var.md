@@ -8,5 +8,5 @@ using the `vars` construct:
 
 `vars <var-name> ... : <sort-name>`
 
-Related: [`on-the-fly`](/wiki/onthefly), [`qualified term`](/wiki/qualified), [`op`](/wiki/op)
+Related: [`on-the-fly`](/CafeOBJ/cafeobj/wiki/onthefly), [`qualified term`](/CafeOBJ/cafeobj/wiki/qualified), [`op`](/CafeOBJ/cafeobj/wiki/op)
 

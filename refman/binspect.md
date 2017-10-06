@@ -1,7 +1,7 @@
 ## `binspect [in <module-name> :] <boolean-term> .` ##
 
 Start an inspection of a Boolean term, that is, and abstracted
-form of the Boolean term is constructed. The abstracted term is shown (like calling [`bshow`](/wiki/bshow).
+form of the Boolean term is constructed. The abstracted term is shown (like calling [`bshow`](/CafeOBJ/cafeobj/wiki/bshow).
 
 ### Example ###
 

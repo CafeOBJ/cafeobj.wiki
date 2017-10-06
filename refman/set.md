@@ -8,5 +8,5 @@ For a list of all available switches, use `set ?`. To see the current
 values, use `show switches`. To single out two general purpose switches,
 `verbose` and `quiet` tell the system to behave in the respective way.
 
-Related: [`switches`](/wiki/switches), [`show`](/wiki/show)
+Related: [`switches`](/CafeOBJ/cafeobj/wiki/switches), [`show`](/CafeOBJ/cafeobj/wiki/show)
 

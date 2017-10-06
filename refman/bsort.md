@@ -1,4 +1,4 @@
-## `bsort` ##
+## `bsort token-predicate creater printer term-predicate` ##
 
-TODO
+Defines a built-in sort. Internal use only.
 

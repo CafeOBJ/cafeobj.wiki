@@ -5,5 +5,5 @@ transition relation, which is reflexive, transitive, and closed under
 operator application. It expresses the fact that two states (terms)
 are connected via transitions.
 
-Related: [search predicates](/wiki/searchpredicate), [`trans`](/wiki/trans)
+Related: [search predicates](/CafeOBJ/cafeobj/wiki/searchpredicate), [`trans`](/CafeOBJ/cafeobj/wiki/trans)
 

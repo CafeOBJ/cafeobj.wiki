@@ -16,11 +16,11 @@ renaming
 
     This expressions describes a new module where sort and/or
     operators are renamed. 
-    `<mappings>` are like in the case of [`view`](/wiki/view) a comma
+    `<mappings>` are like in the case of [`view`](/CafeOBJ/cafeobj/wiki/view) a comma
     separated list of mappings of either sorts (`sort` and `hsort`) or
     operators (`op` and `bop`). Source names may be qualified, while
     target names are not, they are required to be new names. Renaming
-    is often used in combination with [instantiation](/wiki/instantiation).
+    is often used in combination with [instantiation](/CafeOBJ/cafeobj/wiki/instantiation).
 
 summation
   ~ `<mod_exp> + <mod_exp>`

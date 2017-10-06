@@ -1,8 +1,8 @@
-## `:show goal|unproved|proof` ##
+## `:show goal|unproved|proof|discharged` ##
 
 Shows the current goal, the up-to-now unproven (sub-)goals, and the current proof.
 
-Related: [`:describe`](/wiki/citp-describe), [`citp`](/wiki/citp)
+Related: [`:describe`](/CafeOBJ/cafeobj/wiki/citp-describe), [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 
 ### Example ###
 

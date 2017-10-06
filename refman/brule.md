@@ -1,6 +1,6 @@
 ## `brule [ <label-exp> ] <term> => <term> .` ##
 
-Synonym of [`btrans`](/wiki/btrans).
+Synonym of [`btrans`](/CafeOBJ/cafeobj/wiki/btrans).
 
-Related: [`btrans`](/wiki/btrans)
+Related: [`btrans`](/CafeOBJ/cafeobj/wiki/btrans)
 

@@ -1,4 +1,4 @@
 ## `stop` ##
 
-Equivalent to [`stop pattern switch`](/wiki/switch-stop-pattern)
+Equivalent to [`stop pattern switch`](/CafeOBJ/cafeobj/wiki/switch-stop-pattern)
 

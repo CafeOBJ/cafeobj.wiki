@@ -12,10 +12,10 @@ the sort from the former module.
 
 Furthermore, a similar case can arise when operators of the same name
 have been declared with different number of arguments. During operator
-renaming (see [view](/wiki/view)) the need
+renaming (see [view](/CafeOBJ/cafeobj/wiki/view)) the need
 for qualification of the number of parameters might arise. In this
 case the number can be specified after an affixed `/`: 
 `<opname>/<argnr>`
 
-Related: [`qualified term`](/wiki/qualified), [`parameterized module`](/wiki/parameterizedmodule)
+Related: [`qualified term`](/CafeOBJ/cafeobj/wiki/qualified), [`parameterized module`](/CafeOBJ/cafeobj/wiki/parameterizedmodule)
 

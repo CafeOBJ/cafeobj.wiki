@@ -32,7 +32,7 @@ using ephemeral views
 
     `<parameter> <= view to <mod_name> { <view_elements> }`
 
-    See [`view`](/wiki/view) for details concerning `<view_elements>`. The
+    See [`view`](/CafeOBJ/cafeobj/wiki/view) for details concerning `<view_elements>`. The
     `from` parameter in the `view` declaration is taken from
     `<parameter>`.
 

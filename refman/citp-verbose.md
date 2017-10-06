@@ -2,5 +2,5 @@
 
 Turns on verbose reporting of the CITP subsystem.
 
-Related: [`citp`](/wiki/citp)
+Related: [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 

@@ -1,10 +1,10 @@
 ## `stop pattern` switch ##
 
-In [step mode](/wiki/switch-step), this command causes reductions to stop when the reductants get to
+In [step mode](/CafeOBJ/cafeobj/wiki/switch-step), this command causes reductions to stop when the reductants get to
 containing subterms that match the given term. If no term is given,
 this restriction is lifted.
 
-Related: [`step switch`](/wiki/switch-step)
+Related: [`step switch`](/CafeOBJ/cafeobj/wiki/switch-step)
 
 ### Example ###
 

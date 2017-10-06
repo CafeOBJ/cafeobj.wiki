@@ -11,7 +11,7 @@ instantiation.
 Within the module declaration sorts and operators of the parameter
 are qualified with `.<parameter_name>` as seen in the example below.
 
-Related: [qualified sort](/wiki/qualifiedother)
+Related: [qualified sort](/CafeOBJ/cafeobj/wiki/qualifiedother)
 
 ### Example ###
 

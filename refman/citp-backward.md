@@ -1,6 +1,6 @@
 ## `:backward equation|rule` ##
 
-Like [`:equation`](/wiki/citp-equation) and [`:rule`](/wiki/citp-rule), but exchange the left and right side.
+Like [`:equation`](/CafeOBJ/cafeobj/wiki/citp-equation) and [`:rule`](/CafeOBJ/cafeobj/wiki/citp-rule), but exchange the left and right side.
 
-Related: [`:rule`](/wiki/citp-rule), [`:equation`](/wiki/citp-equation), [`:cp`](/wiki/citp-cp), [`citp`](/wiki/citp)
+Related: [`:rule`](/CafeOBJ/cafeobj/wiki/citp-rule), [`:equation`](/CafeOBJ/cafeobj/wiki/citp-equation), [`:cp`](/CafeOBJ/cafeobj/wiki/citp-cp), [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 

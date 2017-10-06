@@ -1,4 +1,5 @@
 ## `exec! [ in <mod-exp> : ] <term> .` ##
 
-TODO
+Obsolete command. Implicitly invokes RWL search predicate in a 
+specific manner. 
 

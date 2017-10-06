@@ -45,5 +45,5 @@ In this case an expression like `q1(1 2 3)` would reduce to
 `p1(1) and p1(2) and p1(3)` (modulo AC), and `q2(1 2 3)` into
 the same term with `or` instead.
 
-Related: [`bceq`](/wiki/bceq), [`beq`](/wiki/beq), [`ceq`](/wiki/ceq)
+Related: [`bceq`](/CafeOBJ/cafeobj/wiki/bceq), [`beq`](/CafeOBJ/cafeobj/wiki/beq), [`ceq`](/CafeOBJ/cafeobj/wiki/ceq)
 

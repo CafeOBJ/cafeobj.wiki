@@ -2,5 +2,5 @@
 
 Negation of the predicate `==`.
 
-Related: [`==`](/wiki/equality)
+Related: [`==`](/CafeOBJ/cafeobj/wiki/equality)
 

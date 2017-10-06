@@ -3,7 +3,7 @@
 Computes the critical pair of the two given equations.
 Here either a label or a full equation can be used to specify the equations.
 
-Related: [`citp`](/wiki/citp)
+Related: [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 
 ### Example ###
 

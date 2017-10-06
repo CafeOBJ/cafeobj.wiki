@@ -1,4 +1,4 @@
 ## `=(n)=>`, `=(n,m)=>`, `=()=>` ##
 
-See [`search predicates`](/wiki/searchpredicate)
+See [`search predicates`](/CafeOBJ/cafeobj/wiki/searchpredicate)
 

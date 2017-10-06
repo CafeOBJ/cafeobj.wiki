@@ -2,7 +2,7 @@
 
 Describes the current proof in more detail.
 
-Related: [`:show`](/wiki/citp-show), [`citp`](/wiki/citp)
+Related: [`:show`](/CafeOBJ/cafeobj/wiki/citp-show), [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 
 ### Example ###
 

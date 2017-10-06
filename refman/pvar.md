@@ -2,5 +2,5 @@
 
 (pignose)
 
-Related: [`vars`](/wiki/var), [`var`](/wiki/var)
+Related: [`vars`](/CafeOBJ/cafeobj/wiki/var), [`var`](/CafeOBJ/cafeobj/wiki/var)
 

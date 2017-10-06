@@ -2,5 +2,5 @@
 
 Set or show various flags of CITP CafeOBJ.
 
-Related: [`citp`](/wiki/citp)
+Related: [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 

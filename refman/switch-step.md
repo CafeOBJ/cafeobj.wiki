@@ -29,9 +29,9 @@ given to the stepper (with our without leading colon `:`):
 `rwt [<number>] .`
 :   set (or unset) max number of rewrite
 
-Other standard CafeOBJ commands that can be used are [`show`](/wiki/show),
-[`describe`](/wiki/describe), [`dirs`](/wiki/dirs), [`set`](/wiki/set), [`cd`](/wiki/cd), 
-[`ls`](/wiki/ls), [`pwd`](/wiki/pwd), [`pushd`](/wiki/pushd), [`popd`](/wiki/popd), 
-[`lisp`](/wiki/lisp), [`lispq`](/wiki/lisp), and (on Unix only)
-[`!`](/wiki/commandexec).
+Other standard CafeOBJ commands that can be used are [`show`](/CafeOBJ/cafeobj/wiki/show),
+[`describe`](/CafeOBJ/cafeobj/wiki/describe), [`dirs`](/CafeOBJ/cafeobj/wiki/dirs), [`set`](/CafeOBJ/cafeobj/wiki/set), [`cd`](/CafeOBJ/cafeobj/wiki/cd), 
+[`ls`](/CafeOBJ/cafeobj/wiki/ls), [`pwd`](/CafeOBJ/cafeobj/wiki/pwd), [`pushd`](/CafeOBJ/cafeobj/wiki/pushd), [`popd`](/CafeOBJ/cafeobj/wiki/popd), 
+[`lisp`](/CafeOBJ/cafeobj/wiki/lisp), [`lispq`](/CafeOBJ/cafeobj/wiki/lisp), and (on Unix only)
+[`!`](/CafeOBJ/cafeobj/wiki/commandexec).
 

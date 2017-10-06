@@ -19,5 +19,5 @@ operators.
     `<op_name>` is given, all operators of the current module are
     checked.
 
-Related: [`regularize`](/wiki/regularize)
+Related: [`regularize`](/CafeOBJ/cafeobj/wiki/regularize)
 

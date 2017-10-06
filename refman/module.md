@@ -18,7 +18,7 @@ are declarations of
 `module` introduces a module without specified semantic type.
 
 If `params` are given, it is a parameterized module. 
-See [`parameterized module`](/wiki/parameterizedmodule) for more details.
+See [`parameterized module`](/CafeOBJ/cafeobj/wiki/parameterizedmodule) for more details.
 
 If `principal_sort_spec` is given, it has to be of the form
 `principal-sort <sortname>` (or `p-sort <sortname>`). The principal

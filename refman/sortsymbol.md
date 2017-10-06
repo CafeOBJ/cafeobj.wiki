@@ -1,4 +1,4 @@
 ## `[` ##
 
-Starts a sort declaration. See [sort declaration](/wiki/sort) for details.
+Starts a sort declaration. See [sort declaration](/CafeOBJ/cafeobj/wiki/sort) for details.
 

@@ -3,5 +3,5 @@
 Short hand for `op <op-spec> : <sorts> -> Bool` defining a
 behavioral predicate.
 
-Related: [`pred`](/wiki/pred), [`bop`](/wiki/bop), [`op`](/wiki/op)
+Related: [`pred`](/CafeOBJ/cafeobj/wiki/pred), [`bop`](/CafeOBJ/cafeobj/wiki/bop), [`op`](/CafeOBJ/cafeobj/wiki/op)
 

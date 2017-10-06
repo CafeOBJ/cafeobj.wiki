@@ -1,8 +1,8 @@
-## `{bshow | :bshow} [tree]` ##
+## `{bshow | :bshow} [{ tree | grind }]` ##
 
-Shows the abstracted Boolean term computed by [`binspect`](/wiki/binspect).
+Shows the abstracted Boolean term computed by [`binspect`](/CafeOBJ/cafeobj/wiki/binspect).
 If the argument `tree` is given, prints out a the abstracted term in tree form.
-The variant with leading colon is for usage during a [CITP](/wiki/citp) proof.
+The variant with leading colon is for usage during a [CITP](/CafeOBJ/cafeobj/wiki/citp) proof.
 
 ### Example ###
 

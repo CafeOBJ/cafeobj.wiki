@@ -5,5 +5,5 @@ transitions.
 Other statements are not allowed within the `axioms` block.
 Optional structuring of the statements in a module.
 
-Related: [`trans`](/wiki/trans), [`eq`](/wiki/eq), [`var`](/wiki/var), [`imports`](/wiki/imports), [`signature`](/wiki/signature)
+Related: [`trans`](/CafeOBJ/cafeobj/wiki/trans), [`eq`](/CafeOBJ/cafeobj/wiki/eq), [`var`](/CafeOBJ/cafeobj/wiki/var), [`imports`](/CafeOBJ/cafeobj/wiki/imports), [`signature`](/CafeOBJ/cafeobj/wiki/signature)
 

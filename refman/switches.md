@@ -10,5 +10,5 @@ show switches
 
 The single switches are described separately in this manual.
 
-Related: [`show`](/wiki/show), [`set`](/wiki/set)
+Related: [`show`](/CafeOBJ/cafeobj/wiki/show), [`set`](/CafeOBJ/cafeobj/wiki/set)
 

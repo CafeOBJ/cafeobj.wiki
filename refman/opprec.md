@@ -4,7 +4,7 @@ CafeOBJ allows for complete freedom of syntax, in particular infix
 operators and overloading. To correctly parse terms that are ambiguous,
 all operators have precedence values. These values can be adjusted
 manually during definition of the operator 
-(see [operator attributes](/wiki/opattr)). In absence of manual
+(see [operator attributes](/CafeOBJ/cafeobj/wiki/opattr)). In absence of manual
 specification of the operator precedence, the values are determined by
 the following rules:
 
@@ -18,5 +18,5 @@ the following rules:
 - all other operators (constants, operators of the form `a _ b`, etc.)
   receive precedence 0.
 
-Related: [operator attributes](/wiki/opattr)
+Related: [operator attributes](/CafeOBJ/cafeobj/wiki/opattr)
 

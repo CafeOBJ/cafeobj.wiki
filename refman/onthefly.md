@@ -1,7 +1,7 @@
 ## on-the-fly declarations ##
 
 Variables and constants can be declared *on-the-fly* (or *inline*). If an 
-equation contains a qualified variable (see [qualified term](/wiki/qualified)),
+equation contains a qualified variable (see [qualified term](/CafeOBJ/cafeobj/wiki/qualified)),
 i.e., `<name>:<sort-name>`, then from this point on *within* the current
 equation only `<name>` is declared as a variable of sort `<sort-name>`.
 
@@ -28,5 +28,5 @@ on-the-fly declaration of constants, like to one of variables, is only
 valid in the current context (i.e., term or axiom). These constant
 definitions are quite common in proof scores.
 
-Related: [`var`](/wiki/var)
+Related: [`var`](/CafeOBJ/cafeobj/wiki/var)
 

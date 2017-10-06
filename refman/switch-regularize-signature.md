@@ -1,4 +1,4 @@
 ## `regularize signature` switch ##
 
-See [`regularize](/wiki/regularize)
+See [`regularize](/CafeOBJ/cafeobj/wiki/regularize)
 

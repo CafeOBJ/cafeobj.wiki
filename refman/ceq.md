@@ -2,7 +2,7 @@
 
 Defines a conditional equation. Spaces around the `if` are obligatory.
 `<boolterm>` needs to be a Boolean term. For other requirements
-see [`eq`](/wiki/eq).
+see [`eq`](/CafeOBJ/cafeobj/wiki/eq).
 
-Related: [`bceq`](/wiki/bceq), [`beq`](/wiki/beq), [`eq`](/wiki/eq)
+Related: [`bceq`](/CafeOBJ/cafeobj/wiki/bceq), [`beq`](/CafeOBJ/cafeobj/wiki/beq), [`eq`](/CafeOBJ/cafeobj/wiki/eq)
 

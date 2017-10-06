@@ -2,5 +2,5 @@
 
 Select a goal for further application of tactics.
 
-Related: [`citp`](/wiki/citp)
+Related: [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 

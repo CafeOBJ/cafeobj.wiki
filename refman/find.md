@@ -1,4 +1,4 @@
-## `find` ##
+## `find {+rule | -rule}` ##
 
-TODO
+Find all axioms which possibly rewrite the current term.
 

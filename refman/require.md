@@ -10,7 +10,7 @@ If a pathname is given, the system searches for a file
 named the pathname instead.
 
 
-Related: [`provide`](/wiki/provide)
+Related: [`provide`](/CafeOBJ/cafeobj/wiki/provide)
 
 ### Example ###
 

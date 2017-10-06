@@ -2,7 +2,7 @@
 
 Define the initial goal for CITP
 
-Related: [`citp`](/wiki/citp)
+Related: [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 
 ### Example ###
 

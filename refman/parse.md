@@ -7,5 +7,5 @@ and returns the parsed and qualified term.
 In case of ambiguous terms, i.e., different possible parse trees, the
 command will prompt for one of the trees.
 
-Related: [`qualified term`](/wiki/qualified)
+Related: [`qualified term`](/CafeOBJ/cafeobj/wiki/qualified)
 

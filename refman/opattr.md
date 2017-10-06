@@ -1,6 +1,6 @@
 ## `operator attributes` ##
 
-In the specification of an operator using the [`op`](/wiki/op) (and
+In the specification of an operator using the [`op`](/CafeOBJ/cafeobj/wiki/op) (and
 related) keyword, attributes of the operator can be specified.
 An `<attribute-list>` is a space-separate list of single
 attribute definitions. Currently the following attributes are
@@ -22,7 +22,7 @@ supported
 `prec: <int>`
   ~ specifies the parsing precedence of the operator, an integer <int>.
     Smaller precedence values designate stronger binding. See
-    [operator precedence](/wiki/opprec) for details of the predefined
+    [operator precedence](/CafeOBJ/cafeobj/wiki/opprec) for details of the predefined
     operator precedence values.
 
 `l-assoc` and `r-assoc`
@@ -52,7 +52,7 @@ supported
 
 `memo`
   ~ tells the system to remember the results of evaluations where the
-    operator appeared. See [`memo` switch](/wiki/switch-memo) for details.
+    operator appeared. See [`memo` switch](/CafeOBJ/cafeobj/wiki/switch-memo) for details.
 
 Remarks:
 
@@ -72,5 +72,5 @@ Remarks:
 
   - A single underbar cannot be an operator name.
 
-Related: [`bop`](/wiki/bop)
+Related: [`bop`](/CafeOBJ/cafeobj/wiki/bop)
 

@@ -21,5 +21,5 @@ mixfix-spec
     Example: `op _+_ : S S -> S`
 
 For the description of `<attribute-list>` see the entry for
-[operator attributes](/wiki/opattr).
+[operator attributes](/CafeOBJ/cafeobj/wiki/opattr).
 

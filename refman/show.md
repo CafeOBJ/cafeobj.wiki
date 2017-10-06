@@ -12,7 +12,7 @@ the `show` command are:
   - `show switches` - lists all possible switches
   - `show term [ tree ]` - displays a term, possible in tree format
 
-See the entry for [`switches`](/wiki/switches) for a full list.
+See the entry for [`switches`](/CafeOBJ/cafeobj/wiki/switches) for a full list.
 
-Related: [`describe`](/wiki/describe), [`switches`](/wiki/switches)
+Related: [`describe`](/CafeOBJ/cafeobj/wiki/describe), [`switches`](/CafeOBJ/cafeobj/wiki/switches)
 

@@ -6,5 +6,5 @@ otherwise in the current module.
 For `reduce` only equations and conditional equations are taken into
 account for reduction.
 
-Related: [`breduce`](/wiki/breduce), [`execute`](/wiki/execute)
+Related: [`breduce`](/CafeOBJ/cafeobj/wiki/breduce), [`execute`](/CafeOBJ/cafeobj/wiki/execute)
 

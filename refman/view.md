@@ -1,7 +1,7 @@
 ## `view <name> from <modname> to <modname> { <viewelems> }` ##
 
 A view specifies ways to bind actual parameters to formal parameters
-(see [parameterized module](/wiki/parameterizedmodule)). The view has to
+(see [parameterized module](/CafeOBJ/cafeobj/wiki/parameterizedmodule)). The view has to
 specify the mapping of the sorts as well as the operators. 
 
 The `<viewelems>` is a comma-separated list of expressions specifying

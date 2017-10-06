@@ -2,5 +2,5 @@
 
 Applies the following set of tactics: `(SI CA TC IP RD)`.
 
-Related: [`citp`](/wiki/citp)
+Related: [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 

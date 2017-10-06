@@ -8,5 +8,5 @@ possible values.
 
 Not discharged sub-goals will remain in the reduced form.
 
-Related: [`:csp-`](/wiki/citp-csp-), [`citp`](/wiki/citp)
+Related: [`:csp-`](/CafeOBJ/cafeobj/wiki/citp-csp-), [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 

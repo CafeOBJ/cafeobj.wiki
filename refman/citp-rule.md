@@ -1,7 +1,7 @@
 ## `:rule` ##
 
-Adds the critical pair computed by the last [`:cp`](/wiki/citp-cp) command
+Adds the critical pair computed by the last [`:cp`](/CafeOBJ/cafeobj/wiki/citp-cp) command
 as rule to the current goal.
 
-Related: [`:equation`](/wiki/citp-equation), [`:cp`](/wiki/citp-cp), [`citp`](/wiki/citp)
+Related: [`:equation`](/CafeOBJ/cafeobj/wiki/citp-equation), [`:cp`](/CafeOBJ/cafeobj/wiki/citp-cp), [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 

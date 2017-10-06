@@ -42,7 +42,7 @@ where each `<selector>` is one of
   ~ Selects the whole term
 
 `subterm`
-  ~ Selects the pre-chosen subterm (see [`choose`](/wiki/choose))
+  ~ Selects the pre-chosen subterm (see [`choose`](/CafeOBJ/cafeobj/wiki/choose))
 
 `( <number_list> )`
   ~ A list of numbers separated by blanks as in `(2 1)` indicates a 
@@ -67,5 +67,5 @@ where each `<selector>` is one of
   commutative, and the current term is `b * c * d * c * e`, then
   then the expression `{2, 4, 5}` selects the subterm `c * c * e`.
 
-Related: [`start`](/wiki/start), [`choose`](/wiki/choose)
+Related: [`start`](/CafeOBJ/cafeobj/wiki/start), [`choose`](/CafeOBJ/cafeobj/wiki/choose)
 

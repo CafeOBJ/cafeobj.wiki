@@ -2,5 +2,5 @@
 
 reduce the term in specified goal <goal-name>.
 
-Related: [`citp`](/wiki/citp)
+Related: [`citp`](/CafeOBJ/cafeobj/wiki/citp)
 
