@@ -75,7 +75,7 @@
 - [`eof`](/CafeOBJ/cafeobj/wiki/eof)
 - [`eq [ <label-exp> ] <term> = <term> .`](/CafeOBJ/cafeobj/wiki/eq)
 - [`:equation`](/CafeOBJ/cafeobj/wiki/citp-equation)
-- [`esc return`](/CafeOBJ/cafeobj/wiki/help)
+- [`esc return`](/CafeOBJ/cafeobj/wiki/escape)
 - [`exec limit` switch](/CafeOBJ/cafeobj/wiki/switch-exec-limit)
 - [`exec trace` switch](/CafeOBJ/cafeobj/wiki/switch-exec-trace)
 - [`exec! [ in <mod-exp> : ] <term> .`](/CafeOBJ/cafeobj/wiki/execute-dash)
